@@ -2207,7 +2207,7 @@ if (guestForm) {
       loading.remove();
 
       if (result.result === 'success') {
-        rsvpShowResult('Ответ отправлен!', 'Спасибо, что ответили. Будем ждать вас на свадьбе!', false);
+        rsvpShowResult('Ответ отправлен!', 'Спасибо, Ваши ответы отправлены!', false);
         guestForm.reset();
       } else {
         throw new Error(result.message || 'Ошибка отправки');
